@@ -15,7 +15,7 @@ def load_power(path):
     df.index = pd.to_datetime(data["unix_seconds"], unit="s", utc=True)
     return df
 
-def load_power2()
+def load_power2():
     path = "/Users/emrekaya/germany_grid_carbon_forecast/data/raw/sample_public_power_2023-04-01_03.json"
 
 path2 = "data/raw/sample_public_power_2023-04-14_17.json"
