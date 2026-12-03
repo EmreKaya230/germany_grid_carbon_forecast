@@ -42,7 +42,7 @@ Date: 18.11.2026
 - Is there a 1 hour shift between radiatiın and generation timestamps?
 - Does Historical API covers 16 APR 2023?
 
-## 5.Methodology Sourceds
+## 5.Methodology Sources
 - CI formula: Maji et al. (2024), Equation (1), p. 2, + bir cümle (generation-weighted average, production-based, imports excluded).
 - Emission factors: IPCC (2014), Annex III, Table A.III.2, lifecycle median 
 - Fossil oil, Fossil coal-derived gas, Hydro pumped storage, Others, Waste are assumption. No documented source 
