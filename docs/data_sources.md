@@ -33,16 +33,7 @@ Date: 18.11.2026
 - Why not earlier: the 2022 energy crisis was mainly caused by the war in Ukraine and Russia's cut in gas supply to Europe, which made that year unusual for the German grid. In addition, nuclear plants were still running then, so earlier data describes a different grid mix.
 - End: 31.10.2026
 
-## 4. Open questions
-- How to treat null values in other columns
-- Meaning of the sign in "Cross border electricity trading"
-- Pumped storage treatment
-- Load: the real measured load is not known at forecast time. A day ahead load forecast could be used as a feature instead. To be decided.
-- Emission factor and type?
-- Is there a 1 hour shift between radiatiın and generation timestamps?
-- Does Historical API covers 16 APR 2023?
-
 ## 5.Methodology Sources
-- CI formula: Maji et al. (2024), Equation (1), p. 2, + bir cümle (generation-weighted average, production-based, imports excluded).
+- CI formula: Maji et al. (2024), Equation (1), p. 2, +(generation-weighted average, production-based, imports excluded).
 - Emission factors: IPCC (2014), Annex III, Table A.III.2, lifecycle median 
 - Fossil oil, Fossil coal-derived gas, Hydro pumped storage, Others, Waste are assumption. No documented source 
